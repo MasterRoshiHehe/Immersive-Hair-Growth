@@ -61,6 +61,14 @@ Without RaceMenu, edit `scripts\.data\hair_growth.json` with the game closed. Th
 
 `luau tests/run.luau` runs the script against a stand-in for the game. It needs [luau](https://github.com/luau-lang/luau/releases).
 
+## Settings for mods by others
+
+The version is the one it is played with. Others may work too. Close the game before you change an `.ini`.
+
+| Mod | What happens | Settings |
+|---|---|---|
+| [Leonida Outfitters](https://github.com/SirReborn/leonida-outfitters) (2.3.3, version Immersive) | It sells more hairstyles. A style this mod does not know counts as length 4. | With Open RaceMenu Port, put those styles into the right list on the **Hair** page |
+
 ## Works together with
 
 - **[Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies)**: Pubic hair grows on the body of Immersive Bodies. Head hair grows without it. Optional.
